@@ -1,0 +1,14 @@
+# Data
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: interactive plots
+# plotly>=5.0.0
